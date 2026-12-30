@@ -1,4 +1,5 @@
 import InventoryPage from './features/inventory/InventoryPage'
+import SalesPage from './features/sales/SalesPage'
 import { useState } from 'react'
 import './App.css'
 
@@ -197,6 +198,8 @@ function App() {
           </>
       ) : activePage === 'Inventory' ? (
         <InventoryPage />
+      ) : activePage === 'Sales' ? (
+        <SalesPage />
       ) : (
         <section className="coming-soon panel">
           <div className="coming-soon-icon">✦</div>
